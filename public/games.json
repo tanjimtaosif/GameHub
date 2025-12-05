@@ -1,0 +1,102 @@
+[
+  {
+    "id": "PUBG",
+    "title": "PlayerUnknown’s Battlegrounds (PUBG)",
+    "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG is a battle royale shooter where 100 players parachute onto an island and scavenge for weapons, vehicles, and supplies to be the last one standing.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "COD",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1962663/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "description": "Warzone is a free-to-play battle royale offering intense combat, tactical gameplay, and cross-platform action in the Call of Duty universe.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": "Apex-Legends",
+    "title": "Apex Legends",
+    "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+    "category": "Hero Shooter",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends is a fast-paced hero shooter set in the Titanfall universe, featuring unique legends, team play, and incredible mobility.",
+    "ratings": "4.7",
+    "developer": "Respawn Entertainment"
+  },
+  {
+    "id": "Valorant",
+    "title": "Valorant",
+    "coverPhoto": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/67fbd4c273f3d5e92a18666c6379db09e74b7cda-1920x1080.jpg",
+    "category": "Tactical FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a competitive 5v5 tactical shooter from Riot Games that combines precise gunplay with unique agent abilities.",
+    "ratings": "4.6",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "Genshin-Impact",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ytimg.com/vi/YcZVsHQBr2k/maxresdefault.jpg",
+    "category": "Action RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/en/",
+    "description": "Genshin Impact is an open-world action RPG featuring elemental combat, beautiful landscapes, and a vast roster of playable characters.",
+    "ratings": "4.8",
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "Fortnite",
+    "title": "Fortnite",
+    "coverPhoto": "https://www.exitlag.com/blog/wp-content/uploads/2024/10/Fortnite-Pictures-The-Ultimate-Visual-Collection-For-Every-Fan-1.webp",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/en-US/home",
+    "description": "Fortnite is a battle royale and creative sandbox experience where players fight, build, and craft their way to victory.",
+    "ratings": "4.4",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "LOL",
+    "title": "League of Legends",
+    "coverPhoto": "https://mcdn.wallpapersafari.com/medium/77/28/c4DmOo.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://www.leagueoflegends.com/",
+    "description": "League of Legends is a strategic 5v5 MOBA where players select champions and work together to destroy the enemy Nexus.",
+    "ratings": "4.7",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "Minecraft",
+    "title": "Minecraft",
+    "coverPhoto": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/MCM_HalloweenSale_Homepage_1920x1080.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a creative sandbox game that lets players build, explore, and survive in infinite worlds made of blocks.",
+    "ratings": "4.9",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "Among-Us",
+    "title": "Among Us",
+    "coverPhoto": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg",
+    "category": "Social Deduction",
+    "downloadLink": "https://innersloth.com/gameAmongUs.php",
+    "description": "Among Us is a social deduction game where crewmates must work together to complete tasks while impostors try to sabotage them.",
+    "ratings": "4.3",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "Clash-Royale",
+    "title": "Clash Royale",
+    "coverPhoto": "https://supercell.com/images/c96611b5b4ccd331e2b4dcb797811894/1681/hero_bg_clashroyale.612fcf42.webp",
+    "category": "Strategy",
+    "downloadLink": "https://clashroyale.com/",
+    "description": "Clash Royale is a real-time multiplayer strategy game featuring the Clash universe, combining deck-building and tower defense mechanics.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  }
+]
